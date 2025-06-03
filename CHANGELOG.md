@@ -5,3 +5,4 @@
 - 2025-05-29: add .env.example
 - 2025-05-31: add events for tracking
 - 2025-06-01: add whitelist merkle verification
+- 2025-06-03: add .env.example
