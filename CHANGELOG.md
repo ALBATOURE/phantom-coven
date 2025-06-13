@@ -8,3 +8,4 @@
 - 2025-06-03: add .env.example
 - 2025-06-03: add pinata upload helper
 - 2025-06-13: improve error handling in deploy script
+- 2025-06-13: tweak gas limits in config
