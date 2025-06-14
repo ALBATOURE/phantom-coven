@@ -10,3 +10,4 @@
 - 2025-06-13: improve error handling in deploy script
 - 2025-06-13: tweak gas limits in config
 - 2025-06-13: refactor contract for gas efficiency
+- 2025-06-14: optimize tokenURI loop
