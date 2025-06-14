@@ -11,3 +11,4 @@
 - 2025-06-13: tweak gas limits in config
 - 2025-06-13: refactor contract for gas efficiency
 - 2025-06-14: optimize tokenURI loop
+- 2025-06-14: add events for tracking
